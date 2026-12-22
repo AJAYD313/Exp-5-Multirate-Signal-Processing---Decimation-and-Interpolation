@@ -103,3 +103,4 @@ xgrid();
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/533e79b5-13dd-431c-bc73-c13b737fa42e" />
 
 # RESULT
+Thus, decimation and interpolation were performed on discrete-time signals. The sampling frequency was reduced from 8000 Hz to 4000 Hz during decimation and increased from 4000 Hz to 8000 Hz during interpolation. The corresponding output waveforms were numerically verified.

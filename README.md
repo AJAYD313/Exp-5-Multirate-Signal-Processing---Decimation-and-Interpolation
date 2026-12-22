@@ -12,10 +12,10 @@
 
 
 # PROGRAM for Interpolation
+```
 
 
-
-
+```
 # OUTPUT and spectrum for Decimation
 
 
